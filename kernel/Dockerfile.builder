@@ -1,6 +1,6 @@
 # Build environment for kernel/build-openwrt.sh.
 # Base image pinned by digest, Debian packages pinned to a snapshot date.
-FROM debian:trixie-slim@sha256:f6b08b09a05725f9431502d3b5714f5c4576e82c1a84fa1debe0c24a7e0c3ec4
+FROM debian:trixie-slim@sha256:353279db7fe205451ab3aaf24621c31ce51c344b72fc8a1e9e8003dc03833747
 
 ARG DEBIAN_SNAPSHOT=20261031T000000Z
 
